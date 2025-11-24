@@ -1,0 +1,9 @@
+mvn compile = Kompilerar alla Java-klasser och gör dem körbara (class filer)
+
+mvn test = Kör alla tester med JUnit 5 och visar om dem lyckas eller failar, skriver ut antal osv.
+
+mvn javadoc:javadoc = Skapar automatisk dokumentation  för alla klasser och metoder i projektet.
+
+mvn package = Packar ihop alla kompilerade klasser till en JAR-fil, t.ex. blir det då target/Library-1.0-SNAPSHOT.jar.
+
+mvn clean = Tar bort target-mappen och alla gamla kompilerade filer så du kan bygga om från börja om man vill det
