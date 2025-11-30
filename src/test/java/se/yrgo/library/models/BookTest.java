@@ -9,26 +9,20 @@ import org.junit.jupiter.api.Test;
  */
 class BookTest {
 
-	//G
-	@Test
-	public void test2EqualBooks() {
+    //G
+    @Test
+    public void test2EqualBooks() {
         Book b1 = new Book(1, "King Kong", "Godzilla", "123", "Fiction", 100);
         Book b2 = new Book(1, "King Kong", "Godzilla", "123", "Fiction", 200);
+        assertEquals(b1, b2);
+    }
 
-        assertEquals(b1.getTitle(), b2.getTitle());
-        assertEquals(b1.getAuthor(), b2.getAuthor());
-        assertEquals(b1.getIsbn(), b2.getIsbn());
 
-	}
-
-	//G
-	@Test
-	public void test2NonEqualBooks() {
+    //G
+    @Test
+    public void test2NonEqualBooks() {
         Book b1 = new Book(1, "King Kong", "Godzilla", "123", "Fiction", 100);
-        Book b2 = new Book(1, "Zlatan", "Zlatko", "111", "Sport", 200);
-        assertNotEquals(b1.getTitle(), b2.getTitle());
-        assertNotEquals(b1.getAuthor(), b2.getAuthor());
-        assertNotEquals(b1.getIsbn(), b2.getIsbn());
-	}
-
+        Book b2 = new Book(2, "Zlatan", "Zlatko", "111", "Sport", 200);
+        assertNotEquals(b1, b2);
+    }
 }

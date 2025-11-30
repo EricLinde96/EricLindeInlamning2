@@ -1,0 +1,49 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'21'
+-sourcepath
+'/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Library 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Library 1.0-SNAPSHOT API'
+se.yrgo.library.models
+se.yrgo.library.ui
+se.yrgo.library.utilities
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/src/main/java = 1763724684865
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/allclasses-index.html = 1764500813140
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/allpackages-index.html = 1764500813144
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/copy.svg = 1764500813203
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/element-list = 1764500812880
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/help-doc.html = 1764500813187
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/index-all.html = 1764500813174
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/index.html = 1764500813121
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/link.svg = 1764500813207
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/member-search-index.js = 1764500813155
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/module-search-index.js = 1764500813147
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/overview-summary.html = 1764500813181
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/overview-tree.html = 1764500813116
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/package-search-index.js = 1764500813150
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/script.js = 1764500813198
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/search-page.js = 1764500813216
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/search.html = 1764500813178
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/search.js = 1764500813212
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/serialized-form.html = 1764500812979
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/stylesheet.css = 1764500813194
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/tag-search-index.js = 1764500813158
+/mnt/c/Users/ericl/Yrgo/Utvecklingsverktyg/Inlamning/InlamningEricLinde/target/apidocs/type-search-index.js = 1764500813152
